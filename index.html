@@ -1,0 +1,54 @@
+<html>
+    <head>
+        
+        <title>search.</title>
+        <style>
+            body {
+                font-family:monospace, sans-serif;
+                background:#121213;
+                color:#EDEDED;
+                text-align:center;
+            }
+            
+            input {
+                width:400px;
+                transition-duration:0.4s;
+                border-radius:2763px;
+                padding:10px;
+                border:solid #212121 1px;
+                background:#1e1e1e;
+                box-shadow:#1C1C1C 0px 0px 40px -5px;
+                color:white;
+            }
+            
+            input:focus {
+                border-color: #1e1e1e;
+                outline: none;             
+            }
+            input:hover {
+                width:410px;
+            }
+            
+            h1 {
+                margin-top:calc(100vh /2 - 63px);
+            }
+            
+        </style>
+    </head>
+    <h1>search.</h1>
+    <input id="input">
+    
+    <script>
+        let search_engine = "https://chatgpt.com/?q="
+        let input = document.getElementById('input');
+input.addEventListener('keydown', (event) => {
+  if (event.key === 'Enter') {
+    event.preventDefault();
+    let url = search_engine + encodeURIComponent(input.value)
+    window.location.href = url
+    
+  }
+});
+    </script>
+    
+</html>
